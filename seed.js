@@ -13,6 +13,7 @@ dotenv.config();
 const seedData = async () => {
     try {
         await connectDB();
+        //database conntection
 
         // Clear all existing data
         await Admin.deleteMany({});

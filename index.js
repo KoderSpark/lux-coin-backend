@@ -10,6 +10,7 @@ import inviteCodeRoutes from './routes/inviteCodes.js';
 import listingRoutes from './routes/listings.js';
 import inquiryRoutes from './routes/inquiries.js';
 import uploadRoutes from './routes/upload.js';
+import inviteRequestRoutes from './routes/inviteRequests.js';
 
 dotenv.config();
 
@@ -31,6 +32,7 @@ app.use('/api/admin/invite-codes', inviteCodeRoutes);
 app.use('/api/listings', listingRoutes);
 app.use('/api/inquiries', inquiryRoutes);
 app.use('/api/upload', uploadRoutes);
+app.use('/api/invite-requests', inviteRequestRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
